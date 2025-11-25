@@ -1,0 +1,60 @@
+﻿@page "/letter-analyzer"
+@using LetterFrequency.Client.Services.IRepository
+@using Microsoft.Extensions.Logging
+@inject IApiClient ApiClient
+@layout Layout.MainLayout
+@inject ILogger<LetterAnalyzer> _logger
+
+<h3 class="mb-3 text-center">Letter Frequency Analyzer</h3>
+
+<div class="container">
+    <div class="card shadow-sm mb-3">
+        <div class="card-body">
+            <label class="form-label fw-bold">Enter text to analyze</label>
+            <textarea @bind="UserText" class="form-control" rows="7" placeholder="Type or paste text here..."></textarea>
+
+            <div class="d-flex justify-content-end mt-3">
+                <button class="btn btn-primary" @onclick="Analyze" disabled="@IsBusy">
+                    @if (IsBusy)
+                    {
+                        <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
+                        <span class="ms-2">Analyzing...</span>
+                    }
+                    else
+                    {
+                        <span>Analyze Text</span>
+                    }
+                </button>
+            </div>
+        </div>
+    </div>
+
+    @if (Results != null)
+    {
+        <div class="card">
+            <div class="card-body">
+                <h5>Results</h5>
+
+                <table class="table table-striped table-bordered mt-2">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Letter</th>
+                            <th class="text-end">Count</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var kv in Results)
+                        {
+                            <tr>
+                                <td>@kv.Key</td>
+                                <td class="text-end">@kv.Value</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+</div>
+
+

@@ -1,0 +1,591 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51AAF2CD-AAC1-4043-9705-04042CAE390C}|LetterFrequency.Tests\\LetterFrequency.Tests.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.tests\\services\\lettercounterservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51AAF2CD-AAC1-4043-9705-04042CAE390C}|LetterFrequency.Tests\\LetterFrequency.Tests.csproj|solutionrelative:letterfrequency.tests\\services\\lettercounterservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51AAF2CD-AAC1-4043-9705-04042CAE390C}|LetterFrequency.Tests\\LetterFrequency.Tests.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.tests\\controllers\\analyzecontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51AAF2CD-AAC1-4043-9705-04042CAE390C}|LetterFrequency.Tests\\LetterFrequency.Tests.csproj|solutionrelative:letterfrequency.tests\\controllers\\analyzecontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51AAF2CD-AAC1-4043-9705-04042CAE390C}|LetterFrequency.Tests\\LetterFrequency.Tests.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51AAF2CD-AAC1-4043-9705-04042CAE390C}|LetterFrequency.Tests\\LetterFrequency.Tests.csproj|solutionrelative:letterfrequency.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.api\\models\\analyzeresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|solutionrelative:letterfrequency.api\\models\\analyzeresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.api\\models\\analyzerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|solutionrelative:letterfrequency.api\\models\\analyzerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.api\\controllers\\analyzecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|solutionrelative:letterfrequency.api\\controllers\\analyzecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.api\\irepository\\ilettercounterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|solutionrelative:letterfrequency.api\\irepository\\ilettercounterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.api\\repository\\lettercounterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|solutionrelative:letterfrequency.api\\repository\\lettercounterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\services\\repository\\apiclient .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\services\\repository\\apiclient .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\components\\pages\\letteranalyzer.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\components\\pages\\letteranalyzer.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\components\\pages\\letteranalyzer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\components\\pages\\letteranalyzer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\services\\irepository\\iapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\services\\irepository\\iapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.client\\dto\\analyzeresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED6E315F-363F-4053-9F5A-F5F3E806A399}|LetterFrequency.Client\\LetterFrequency.Client.csproj|solutionrelative:letterfrequency.client\\dto\\analyzeresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.api\\letterfrequency.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|solutionrelative:letterfrequency.api\\letterfrequency.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|solutionrelative:letterfrequency.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|solutionrelative:letterfrequency.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|c:\\users\\user\\onedrive - cms computers limited\\desktop\\earthsoft_assignment\\letterfrequency.api\\letterfrequency.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CC50950E-3C14-4232-B9CF-AF9B99A24B27}|LetterFrequency.Api\\LetterFrequency.Api.csproj|solutionrelative:letterfrequency.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\App.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\App.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Services\\IRepository\\IApiClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\Services\\IRepository\\IApiClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\Home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\Pages\\Home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Layout\\NavMenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\Layout\\NavMenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Layout\\MainLayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\Layout\\MainLayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Services\\Repository\\ApiClient .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\Services\\Repository\\ApiClient .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\DTO\\AnalyzeResponseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\DTO\\AnalyzeResponseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\Counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LetterFrequency.Clien\\Pages\\Counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnalyzeControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Tests\\Controllers\\AnalyzeControllerTests.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Tests\\Controllers\\AnalyzeControllerTests.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Tests\\Controllers\\AnalyzeControllerTests.cs",
+              "RelativeToolTip": "LetterFrequency.Tests\\Controllers\\AnalyzeControllerTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:18:20.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LetterCounterServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Tests\\Services\\LetterCounterServiceTests.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Tests\\Services\\LetterCounterServiceTests.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Tests\\Services\\LetterCounterServiceTests.cs",
+              "RelativeToolTip": "LetterFrequency.Tests\\Services\\LetterCounterServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:17:55.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "LetterFrequency.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:13:32.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AnalyzeController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Controllers\\AnalyzeController.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Api\\Controllers\\AnalyzeController.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Controllers\\AnalyzeController.cs",
+              "RelativeToolTip": "LetterFrequency.Api\\Controllers\\AnalyzeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:46:24.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "LetterFrequency.Client\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T06:04:37.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LetterCounterService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Repository\\LetterCounterService.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Api\\Repository\\LetterCounterService.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Repository\\LetterCounterService.cs",
+              "RelativeToolTip": "LetterFrequency.Api\\Repository\\LetterCounterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:47:10.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Program.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Program.cs",
+              "RelativeToolTip": "LetterFrequency.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T05:39:48.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILetterCounterService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\IRepository\\ILetterCounterService.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Api\\IRepository\\ILetterCounterService.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\IRepository\\ILetterCounterService.cs",
+              "RelativeToolTip": "LetterFrequency.Api\\IRepository\\ILetterCounterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:46:54.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AnalyzeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Models\\AnalyzeRequest.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Api\\Models\\AnalyzeRequest.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Models\\AnalyzeRequest.cs",
+              "RelativeToolTip": "LetterFrequency.Api\\Models\\AnalyzeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:52:56.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AnalyzeResponse.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Models\\AnalyzeResponse.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Api\\Models\\AnalyzeResponse.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Models\\AnalyzeResponse.cs",
+              "RelativeToolTip": "LetterFrequency.Api\\Models\\AnalyzeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:53:08.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApiClient .cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Services\\Repository\\ApiClient .cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\Services\\Repository\\ApiClient .cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Services\\Repository\\ApiClient .cs",
+              "RelativeToolTip": "LetterFrequency.Client\\Services\\Repository\\ApiClient .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T05:43:52.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LetterAnalyzer.razor.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Pages\\LetterAnalyzer.razor.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\Components\\Pages\\LetterAnalyzer.razor.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Pages\\LetterAnalyzer.razor.cs",
+              "RelativeToolTip": "LetterFrequency.Client\\Components\\Pages\\LetterAnalyzer.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T05:56:14.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "LetterFrequency.Client\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T06:24:15.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainLayout.razor.css",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\Components\\Layout\\MainLayout.razor.css",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeToolTip": "LetterFrequency.Client\\Components\\Layout\\MainLayout.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-24T06:25:02.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LetterAnalyzer.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Pages\\LetterAnalyzer.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\Components\\Pages\\LetterAnalyzer.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Pages\\LetterAnalyzer.razor",
+              "RelativeToolTip": "LetterFrequency.Client\\Components\\Pages\\LetterAnalyzer.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T05:44:22.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\App.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\App.razor",
+              "RelativeToolTip": "LetterFrequency.Client\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T06:20:22.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "LetterFrequency.Client\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T06:00:22.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Services\\IRepository\\IApiClient.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\Services\\IRepository\\IApiClient.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\Services\\IRepository\\IApiClient.cs",
+              "RelativeToolTip": "LetterFrequency.Client\\Services\\IRepository\\IApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T05:43:44.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AnalyzeResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\DTO\\AnalyzeResponseDto.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Client\\DTO\\AnalyzeResponseDto.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Client\\DTO\\AnalyzeResponseDto.cs",
+              "RelativeToolTip": "LetterFrequency.Client\\DTO\\AnalyzeResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T05:44:39.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Properties\\launchSettings.json",
+              "RelativeToolTip": "LetterFrequency.Clien\\Properties\\launchSettings.json",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T05:07:12.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\App.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\App.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\App.razor",
+              "RelativeToolTip": "LetterFrequency.Clien\\App.razor",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T05:03:39.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LetterAnalyzer.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor",
+              "RelativeToolTip": "LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T06:03:58.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Services\\IRepository\\IApiClient.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\Services\\IRepository\\IApiClient.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Services\\IRepository\\IApiClient.cs",
+              "RelativeToolTip": "LetterFrequency.Clien\\Services\\IRepository\\IApiClient.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:00:41.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LetterFrequency.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\LetterFrequency.Api.csproj",
+              "RelativeDocumentMoniker": "LetterFrequency.Api\\LetterFrequency.Api.csproj",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\LetterFrequency.Api.csproj",
+              "RelativeToolTip": "LetterFrequency.Api\\LetterFrequency.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-22T05:43:19.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\Home.razor",
+              "RelativeToolTip": "LetterFrequency.Clien\\Pages\\Home.razor",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T04:35:10.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Program.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Program.cs",
+              "RelativeToolTip": "LetterFrequency.Clien\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:56:41.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "LetterFrequency.Clien\\Layout\\NavMenu.razor",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T06:27:16.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "LetterFrequency.Clien\\Layout\\MainLayout.razor",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T04:35:02.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ApiClient .cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Services\\Repository\\ApiClient .cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\Services\\Repository\\ApiClient .cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Services\\Repository\\ApiClient .cs",
+              "RelativeToolTip": "LetterFrequency.Clien\\Services\\Repository\\ApiClient .cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:01:08.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "LetterFrequency.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "LetterFrequency.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T06:37:29.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LetterAnalyzer.razor.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor.cs",
+              "RelativeToolTip": "LetterFrequency.Clien\\Pages\\LetterAnalyzer.razor.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:04:28.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Program.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\Program.cs",
+              "RelativeToolTip": "LetterFrequency.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:39:30.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "LetterFrequency.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Api\\appsettings.Development.json",
+              "RelativeToolTip": "LetterFrequency.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T06:47:36.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AnalyzeResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\DTO\\AnalyzeResponseDto.cs",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\DTO\\AnalyzeResponseDto.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\DTO\\AnalyzeResponseDto.cs",
+              "RelativeToolTip": "LetterFrequency.Clien\\DTO\\AnalyzeResponseDto.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:24:07.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "LetterFrequency.Clien\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive - CMS Computers Limited\\Desktop\\EarthSoft_Assignment\\LetterFrequency.Api\\LetterFrequency.Clien\\Pages\\Counter.razor",
+              "RelativeToolTip": "LetterFrequency.Clien\\Pages\\Counter.razor",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T06:03:20.265Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

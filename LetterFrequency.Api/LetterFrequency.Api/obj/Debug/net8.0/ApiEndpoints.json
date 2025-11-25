@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "LetterFrequency.Api.Controllers.AnalyzeController",
+    "Method": "Analyze",
+    "RelativePath": "api/Analyze/analyze",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "LetterFrequency.Api.Models.AnalyzeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

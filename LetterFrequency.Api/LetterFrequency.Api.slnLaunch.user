@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "LetterFrequency.Api\\LetterFrequency.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "LetterFrequency.Client\\LetterFrequency.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
